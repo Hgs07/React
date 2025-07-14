@@ -16,7 +16,7 @@ const AutorForm = () => {
   const [autorConsultado, setAutorConsultado] = useState(null);
   const [mensajeError, setMensajeError] = useState('');
 
-  const apiUrl = "http://localhost:5211/api/AutorControlador";
+  const apiUrl = "https://autorapimicro.somee.com/api/AutorControlador";
 
   const obtenerAutores = async () => {
     try {
