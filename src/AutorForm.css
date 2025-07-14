@@ -1,0 +1,47 @@
+.autor-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.seccion {
+  margin-bottom: 2rem;
+}
+
+input {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  width: 100%;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+}
+
+.consulta-grupo {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.autor-info {
+  background: #f1f1f1;
+  padding: 1rem;
+  border-radius: 5px;
+}

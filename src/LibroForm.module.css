@@ -1,0 +1,128 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+  color: #2c3e50;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.section {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.sectionTitle {
+  color: #3498db;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #2980b9;
+}
+
+.secondaryButton {
+  background-color: #e74c3c;
+}
+
+.secondaryButton:hover {
+  background-color: #c0392b;
+}
+
+.bookList {
+  list-style: none;
+  padding: 0;
+}
+
+.bookItem {
+  background-color: #f8f9fa;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.bookItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.bookTitle {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.bookDate {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background-color: #ecf0f1;
+  margin: 2rem 0;
+}
+
+.error {
+  color: #e74c3c;
+  padding: 0.75rem;
+  background-color: #fadbd8;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.queryResult {
+  background-color: #e8f4fc;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.queryResult h4 {
+  margin-top: 0;
+  color: #2980b9;
+}
